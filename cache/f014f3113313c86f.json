@@ -90,7 +90,7 @@
     "myCommits": 43
   },
   "eitchtee/eitchtee": {
-    "commitCount": 384,
+    "commitCount": 385,
     "additions": 1014,
     "deletions": 238,
     "myCommits": 14
@@ -210,10 +210,10 @@
     "myCommits": 6
   },
   "eitchtee/WYGIWYH": {
-    "commitCount": 2266,
-    "additions": 596796,
-    "deletions": 304903,
-    "myCommits": 1932
+    "commitCount": 2287,
+    "additions": 607247,
+    "deletions": 310031,
+    "myCommits": 1950
   },
   "eitchtee/VCM": {
     "commitCount": 39,
@@ -282,28 +282,28 @@
     "myCommits": 15
   },
   "eitchtee/Via_apps": {
-    "commitCount": 31,
-    "additions": 10460,
-    "deletions": 467,
-    "myCommits": 31
+    "commitCount": 32,
+    "additions": 11153,
+    "deletions": 557,
+    "myCommits": 32
   },
   "eitchtee/Via_browser": {
-    "commitCount": 18,
-    "additions": 3517,
-    "deletions": 111,
-    "myCommits": 18
+    "commitCount": 19,
+    "additions": 3940,
+    "deletions": 240,
+    "myCommits": 19
   },
   "eitchtee/Via": {
-    "commitCount": 3,
-    "additions": 10864,
-    "deletions": 12,
-    "myCommits": 3
+    "commitCount": 4,
+    "additions": 11617,
+    "deletions": 124,
+    "myCommits": 4
   },
   "eitchtee/ViaFCMRelay": {
-    "commitCount": 2,
-    "additions": 3023,
-    "deletions": 0,
-    "myCommits": 2
+    "commitCount": 3,
+    "additions": 3135,
+    "deletions": 27,
+    "myCommits": 3
   },
   "eitchtee/OpenUlanzi": {
     "commitCount": 52,
@@ -330,9 +330,9 @@
     "myCommits": 6
   },
   "eitchtee/iris": {
-    "commitCount": 136,
-    "additions": 145700,
-    "deletions": 11269,
-    "myCommits": 136
+    "commitCount": 156,
+    "additions": 166629,
+    "deletions": 13879,
+    "myCommits": 156
   }
 }
