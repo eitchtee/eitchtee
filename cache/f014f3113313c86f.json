@@ -90,7 +90,7 @@
     "myCommits": 43
   },
   "eitchtee/eitchtee": {
-    "commitCount": 389,
+    "commitCount": 390,
     "additions": 1014,
     "deletions": 238,
     "myCommits": 14
@@ -312,10 +312,10 @@
     "myCommits": 52
   },
   "eitchtee/zeppos-watchfaces": {
-    "commitCount": 5,
-    "additions": 15857,
-    "deletions": 6,
-    "myCommits": 5
+    "commitCount": 7,
+    "additions": 15867,
+    "deletions": 14,
+    "myCommits": 7
   },
   "eitchtee/WYGIWYH-site": {
     "commitCount": 9,
@@ -330,9 +330,15 @@
     "myCommits": 6
   },
   "eitchtee/iris": {
-    "commitCount": 181,
-    "additions": 182272,
-    "deletions": 14704,
-    "myCommits": 181
+    "commitCount": 183,
+    "additions": 182409,
+    "deletions": 14716,
+    "myCommits": 183
+  },
+  "eitchtee/shareplus": {
+    "commitCount": 31,
+    "additions": 18109,
+    "deletions": 1688,
+    "myCommits": 31
   }
 }
